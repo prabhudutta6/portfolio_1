@@ -48,20 +48,6 @@ automatically. Photos fill the frame, so crop each one to its slideshow's shape 
 - **Resume:** replace `assets/Prabhudutta_Mangual_Resume.pdf` with the new version (keep the file name).
 - **Photos:** `profile.jpg` is the round hero portrait (square, 800 × 800); `about.jpg` is the team photo (4:3).
 
-## Contact form
-
-The "Send me a message" form emails you directly through FormSubmit (formsubmit.co), a free
-service that needs no account. The address it sends to is `formEndpoint` in `js/main.js`.
-
-**One-time activation:** the first message sent through the form makes FormSubmit email you an
-"Activate Form" link at prabhuduttamangual@gmail.com. Click it once; after that every message
-arrives in your inbox, with the visitor's email set as the reply-to. That activation email also
-gives you a random alias you can use in `formEndpoint` instead of your address, if you'd rather
-not show your email in the page's code.
-
-The form needs the site to be opened through a web address (your hosted site, or
-`http://localhost:5500` while testing), not by double-clicking `index.html`.
-
 ## Design
 
 Palette: Smoky Black `#11120D`, Olive Drab `#565449`, Bone `#D8CFBC` and Floral White `#FFFBF4`,

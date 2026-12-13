@@ -687,8 +687,10 @@ p { margin: 0 0 1em; }
 .contact-info h2 { font-size: clamp(2rem, 4vw, 3rem); letter-spacing: -.03em; line-height: 1.1; }
 .contact-info > p:not(.eyebrow) { font-size: 1.05rem; }
 
-.contact-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 4rem; align-items: start; }
-.contact-cards { display: grid; gap: .8rem; margin-top: 2rem; }
+.contact-grid { display: grid; grid-template-columns: 1fr; gap: 2rem; }
+.contact-info > p:not(.eyebrow) { max-width: 40rem; }
+.contact-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-top: 2rem; }
+@media (max-width: 900px) { .contact-cards { grid-template-columns: 1fr; } }
 .contact-card {
   display: flex;
   align-items: center;
@@ -715,34 +717,6 @@ a.contact-card:hover { background: var(--soft); border-color: var(--line-strong)
   color: var(--accent-ink);
 }
 
-.contact-form { padding: 2.2rem; border: 1px solid var(--line); border-radius: 18px; background: var(--surface); color: var(--text); box-shadow: var(--shadow); }
-.contact-form h3 { margin-bottom: .3rem; font-size: 1.3rem; }
-.form-note { font-size: .88rem; color: var(--muted); }
-.field { display: block; margin-bottom: 1rem; }
-.field span { display: block; margin-bottom: .35rem; font-size: .88rem; font-weight: 600; color: var(--ink); }
-.field input,
-.field textarea {
-  width: 100%;
-  padding: .78rem .9rem;
-  border: 1px solid var(--line-strong);
-  border-radius: 8px;
-  background: var(--paper);
-  color: var(--ink);
-  font: inherit;
-  transition: border-color .15s, box-shadow .15s, background-color .15s;
-}
-.field textarea { resize: vertical; min-height: 120px; }
-.field input:focus,
-.field textarea:focus { outline: none; border-color: var(--ink); background: var(--surface); box-shadow: 0 0 0 4px rgba(17, 18, 13, .08); }
-.field small { font-weight: 500; color: var(--muted); }
-.hp { position: absolute; left: -9999px; width: 1px; height: 1px; opacity: 0; }  /* spam trap */
-.form-status { margin: 1rem 0 0; padding: .75rem 1rem; border-radius: 10px; font-size: .9rem; line-height: 1.45; }
-.form-status.is-ok { background: var(--accent-soft); color: var(--ink); }
-.form-status.is-info { background: var(--soft); color: var(--text); }
-.form-status.is-error { background: #f6e3dc; color: #8c3b1f; }
-.contact-form .btn-dark:disabled { opacity: .7; cursor: progress; transform: none; }
-.form-alt { margin: 1rem 0 0; font-size: .88rem; text-align: center; color: var(--muted); }
-.form-alt a { font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
 
 /* ---------- Footer ---------- */
 .site-footer {
@@ -901,8 +875,6 @@ a.contact-card:hover { background: var(--soft); border-color: var(--line-strong)
 .ri-link { color: var(--accent-ink); }
 
 /* ---- contact ---- */
-.contact-form .btn-dark { background: var(--accent-ink); }
-.contact-form .btn-dark:hover { background: var(--accent-ink); filter: brightness(1.1); }
 
 /* ---- About: "open to opportunities" keywords ---- */
 .open-to { margin-top: 1.4rem; }
@@ -970,7 +942,6 @@ a.contact-card:hover { background: var(--soft); border-color: var(--line-strong)
   .ri-date { order: -1; padding-top: 0; }
 
   .quote-card,
-  .contact-form { padding: 1.6rem; }
 }
 
 @media (max-width: 640px) {

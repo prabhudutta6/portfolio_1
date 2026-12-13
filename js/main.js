@@ -7,11 +7,6 @@ const PROFILE = {
   linkedin: "https://www.linkedin.com/in/prabhudutta-mangual-1709a7190/",
   github: "", // add a GitHub URL here and a button with data-link="github" if you want one
   resume: "assets/Prabhudutta_Mangual_Resume.pdf",
-  // The contact form sends messages through FormSubmit (formsubmit.co) to your email.
-  // The first message sent triggers an "Activate Form" email to you: click it once and
-  // every message after that lands in your inbox. FormSubmit's activation email also gives
-  // you a random alias you can put here instead of your address, to hide your email.
-  formEndpoint: "https://formsubmit.co/ajax/prabhuduttamangual@gmail.com",
 };
 
 (function () {
@@ -400,64 +395,6 @@ const PROFILE = {
     }
 
     layout();
-  });
-
-  /* ---------- Contact form: sends the message straight to your inbox (via FormSubmit) ---------- */
-  const form = $("#contact-form");
-  const formStatus = $(".form-status", form);
-  const sendBtn = $('button[type="submit"]', form);
-  const sendLabel = $(".btn-label", sendBtn);
-
-  function setStatus(type, text) {
-    formStatus.hidden = false;
-    formStatus.className = "form-status is-" + type;
-    formStatus.textContent = text;
-  }
-
-  form.addEventListener("submit", async (e) => {
-    e.preventDefault();
-    const data = new FormData(form);
-    if (String(data.get("_honey") || "").trim()) return; // a bot filled the hidden spam-trap field
-
-    const name = String(data.get("name")).trim();
-    const email = String(data.get("email")).trim();
-    const subject = String(data.get("subject") || "").trim();
-    const message = String(data.get("message")).trim();
-
-    sendBtn.disabled = true;
-    sendLabel.textContent = "Sending...";
-    formStatus.hidden = true;
-
-    try {
-      const res = await fetch(PROFILE.formEndpoint, {
-        method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
-        body: JSON.stringify({
-          name,
-          email,
-          message,
-          _subject: subject ? "Portfolio: " + subject : "New message from " + name + " (portfolio)",
-          _replyto: email,
-          _template: "table",
-          _captcha: "false",
-        }),
-      });
-      const result = await res.json().catch(() => ({}));
-      if (res.ok && String(result.success) === "true") {
-        form.reset();
-        setStatus("ok", "Thanks! Your message has been sent. I'll get back to you soon.");
-      } else if (/activat/i.test(result.message || "")) {
-        // only happens before the form is activated (see PROFILE.formEndpoint above)
-        setStatus("info", "This form is waiting for activation. Check " + PROFILE.email + " for an \"Activate Form\" email from FormSubmit.");
-      } else {
-        throw new Error(result.message || "Request failed");
-      }
-    } catch (err) {
-      setStatus("error", "Sorry, the message couldn't be sent. Please email me directly at " + PROFILE.email + ".");
-    } finally {
-      sendBtn.disabled = false;
-      sendLabel.textContent = "Send message";
-    }
   });
 
   /* ---------- Footer year ---------- */
