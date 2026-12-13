@@ -1,0 +1,13 @@
+# Private originals (resumes with phone number / date of birth, full-size photos, presentation)
+my_Details/
+
+# Old resume PDF with personal details; the site no longer links to it
+assets/Prabhudutta_Mangual_Resume.pdf
+
+# Local tool settings
+.claude/
+
+# System files
+Thumbs.db
+desktop.ini
+.DS_Store

@@ -1,0 +1,663 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prabhudutta Mangual | Mechanical Engineering Portfolio</title>
+  <meta name="description" content="Prabhudutta Mangual, final-year Mechanical Engineering student at NIT Rourkela: FEA and design work at TVS Motor, microthruster research at IISc, Formula Student powertrain, and composites research.">
+  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.add('js');</script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Icon set (used with <svg class="icon"><use href="#i-name"/></svg>) -->
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+    <symbol id="i-linkedin" viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5"/><path d="M12 15V3"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-arrow-down" viewBox="0 0 24 24"><path d="M12 5v14"/><path d="m19 12-7 7-7-7"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="m5 12 7-7 7 7"/><path d="M12 19V5"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></symbol>
+    <symbol id="i-map-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+    <symbol id="i-grad" viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect width="18" height="18" x="3" y="4" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24"><path d="M10 2v7.31"/><path d="M14 9.3V1.99"/><path d="M8.5 2h7"/><path d="M14 9.3a6.5 6.5 0 1 1-4 0"/><path d="M5.52 16h12.96"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></symbol>
+    <symbol id="i-activity" viewBox="0 0 24 24"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></symbol>
+    <symbol id="i-wrench" viewBox="0 0 24 24"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></symbol>
+    <symbol id="i-code" viewBox="0 0 24 24"><path d="m16 18 6-6-6-6"/><path d="m8 6-6 6 6 6"/></symbol>
+    <symbol id="i-gauge" viewBox="0 0 24 24"><path d="m12 14 4-4"/><path d="M3.34 19a10 10 0 1 1 17.32 0"/></symbol>
+    <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect width="14" height="14" x="8" y="8" rx="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></symbol>
+    <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+    <symbol id="i-chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></symbol>
+  </svg>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <!-- Logo slot: put a logo here later, e.g. <a href="#home" class="brand"><img src="assets/images/logo.svg" alt="Prabhudutta Mangual"></a> -->
+      <div class="brand-slot"></div>
+
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="name">Prabhudutta</span></h1>
+          <p class="hero-lead">
+            Final-year mechanical engineering student at NIT Rourkela who enjoys
+            <span class="u">designing</span>, <span class="u">simulating</span> and <span class="u">testing</span> real hardware.
+          </p>
+
+          <div class="hero-cta">
+            <!-- Connect menu: links are filled in from PROFILE in js/main.js -->
+            <div class="connect">
+              <button class="btn btn-dark btn-lg connect-toggle" type="button" aria-expanded="false" aria-controls="connect-menu">
+                Connect with me
+                <svg class="icon chev" aria-hidden="true"><use href="#i-chevron"/></svg>
+              </button>
+              <div class="connect-menu" id="connect-menu" hidden>
+                <a class="connect-item" data-link="gmail" href="mailto:prabhuduttamangual@gmail.com" target="_blank" rel="noopener">
+                  <span class="connect-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+                  <span><strong>Email me on Gmail</strong><small data-text="email">prabhuduttamangual@gmail.com</small></span>
+                </a>
+                <a class="connect-item" data-link="linkedin" href="https://www.linkedin.com/in/prabhudutta-mangual-1709a7190/" target="_blank" rel="noopener">
+                  <span class="connect-icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+                  <span><strong>Connect on LinkedIn</strong><small>Prabhudutta Mangual</small></span>
+                </a>
+                <button class="connect-item" type="button" data-copy="email">
+                  <span class="connect-icon"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg></span>
+                  <span><strong>Copy email address</strong><small>Paste it into any mail app</small></span>
+                </button>
+              </div>
+            </div>
+            <a class="text-link" href="#experience">See my work <svg class="icon" aria-hidden="true"><use href="#i-arrow-down"/></svg></a>
+          </div>
+        </div>
+
+        <div class="hero-photo">
+          <div class="photo-frame">
+            <!-- Square photo; the page crops it to a circle -->
+            <img src="assets/images/profile.jpg" alt="Portrait of Prabhudutta Mangual" width="800" height="800">
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ ABOUT ============ -->
+    <section class="section section-dark" id="about">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">About</p>
+          <h2>Engineering with equations, simulations and data</h2>
+        </header>
+
+        <div class="about-grid">
+          <div class="about-media reveal slideshow" role="group" aria-label="Photo of Prabhudutta">
+            <div class="slides">
+              <figure class="slide is-active" data-caption="At IISc Bengaluru during the IAS Summer Research Fellowship">
+                <img src="assets/images/gallery/about-iisc.jpg" alt="Prabhudutta in front of the main building at IISc Bengaluru" width="1400" height="1050" loading="lazy">
+              </figure>
+            </div>
+            <div class="slideshow-bar">
+              <p class="slide-caption">At IISc Bengaluru during the IAS Summer Research Fellowship</p>
+              <div class="slide-dots"></div>
+            </div>
+          </div>
+
+          <div class="about-body reveal">
+            <p>
+              I'm drawn to a fundamental question: how do materials and structures deform, crack and fail, and
+              how can we predict it before it happens? I enjoy working from continuum mechanics to computation,
+              using FEA, CAD and physics-informed machine learning to turn the physics of failure into robust
+              designs. Outside engineering I'm a drummer, and it taught me what I bring to every project: you get
+              better by showing up, making mistakes, and doing it again.
+            </p>
+
+            <div class="open-to">
+              <p class="open-to-label">Open to opportunities in</p>
+              <ul class="chips">
+                <li>Structural Engineering</li><li>Mechanical Design</li><li>Composites</li><li>FEA &amp; CAE</li>
+                <li>Computational Mechanics</li><li>Physics-Informed ML (PINNs)</li><li>Digital Twins</li>
+              </ul>
+            </div>
+
+            <dl class="facts">
+              <div class="fact">
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-grad"/></svg></span>
+                <div><dt>Degree</dt><dd>B.Tech, Mechanical Engg.</dd></div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span>
+                <div><dt>Batch</dt><dd>2023 &ndash; 2027</dd></div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg></span>
+                <div><dt>Location</dt><dd>Odisha, India</dd></div>
+              </div>
+              <div class="fact">
+                <span class="fact-icon"><svg class="icon" aria-hidden="true"><use href="#i-target"/></svg></span>
+                <div><dt>Interests</dt><dd>Structural analysis, FEA &amp; CAE, composites, PINNs</dd></div>
+              </div>
+            </dl>
+
+            <div class="learning-card">
+              <span class="learning-icon"><svg class="icon" aria-hidden="true"><use href="#i-flask"/></svg></span>
+              <div>
+                <strong>Currently working on</strong>
+                <p>An inverse physics-informed neural network (PINN) that predicts crack length in hydrogels from their natural frequencies.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ EXPERIENCE ============ -->
+    <section class="section" id="experience">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Experience</p>
+          <h2>Where I've worked</h2>
+          <p>Industry and research internships. Pick a card to see what I did there.</p>
+        </header>
+
+        <div class="carousel reveal" role="region" aria-roledescription="carousel" aria-label="Experience">
+          <div class="cf-side">
+            <div class="cf-stage">
+              <button class="cf-card is-active" type="button">
+                <span class="cf-photos">
+                  <img class="cf-photo is-active" src="assets/images/gallery/tvs-hosur.jpg" alt="" style="object-position: 80% 50%" loading="lazy">
+                </span>
+                <span class="cf-label"><span class="cf-kicker">Design Intern (R&amp;D) &middot; 2026</span><span class="cf-title">TVS Motor Company</span></span>
+              </button>
+              <button class="cf-card" type="button">
+                <span class="cf-photos">
+                  <img class="cf-photo is-active" src="assets/images/gallery/iisc-mech-dept.jpg" alt="" style="object-position: 72% 50%" loading="lazy">
+                  <img class="cf-photo" src="assets/images/gallery/iisc-ias-meeting.jpg" alt="" style="object-position: 50% 50%" loading="lazy">
+                </span>
+                <span class="cf-label"><span class="cf-kicker">IAS Summer Research Fellow &middot; 2025</span><span class="cf-title">IISc Bengaluru</span></span>
+              </button>
+            </div>
+            <div class="cf-controls">
+              <button class="cf-arrow cf-prev" type="button" aria-label="Previous"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              <div class="cf-dots"></div>
+              <button class="cf-arrow cf-next" type="button" aria-label="Next"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </div>
+          <div class="cf-details" aria-live="polite">
+          <article class="cf-detail is-active">
+            <p class="kicker">Industry &middot; TVS Motor Company, Hosur &middot; May &ndash; Jul 2026</p>
+            <h3>EV Powertrain Gearcase Mount Failure</h3>
+            <p>Investigated a field failure of an EV powertrain gearcase mount using FEA and found an overlooked lateral load that matched the fracture location. I then built a reduced-order Python framework to estimate mount loads early in design: a 3-DOF vehicle model driven by RLDA wheel-force data and a 6-DOF powertrain model validated against published natural frequencies.</p>
+            <ul class="metrics"><li><strong>~2.5 kN</strong><span>overlooked lateral load</span></li><li><strong>&minus;61%</strong><span>peak stress, tapered ribs</span></li><li><strong>3 + 6</strong><span>DOF vehicle &amp; powertrain models</span></li></ul>
+            <ul class="chips"><li>FEA</li><li>Failure analysis</li><li>Vehicle dynamics</li><li>Python</li></ul>
+            <a class="btn btn-dark btn-block" href="https://drive.google.com/file/d/19S4fWX4-r5jKqtfaYNmbVo36NkpBLurU/view?usp=drivesdk" target="_blank" rel="noopener">View internship certificate <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="cf-detail">
+            <p class="kicker">Research fellowship &middot; IISc Bengaluru &middot; May &ndash; Jul 2025</p>
+            <h3>Microthruster Testing in High Vacuum</h3>
+            <p>As an IAS Summer Research Fellow, I characterised a microthruster in a high-vacuum chamber, measuring thrust, temperature and pressure with thermocouples, pressure transducers and a calibrated thrust arm to study capillary-driven water flow and choked vapour flow through micro-nozzles. I also co-developed a reusable, modular thruster assembly, built a custom rig to measure wick permeability, and analysed the results in Python and Excel.</p>
+            <ul class="metrics"><li><strong>&minus;75%</strong><span>component replacement time</span></li></ul>
+            <ul class="chips"><li>Vacuum testing</li><li>Instrumentation</li><li>Test rig design</li><li>Python</li></ul>
+            <a class="btn btn-dark btn-block" href="https://drive.google.com/file/d/1OfYV0QfSX2Svei1luyRqaD5AEFLZe6mP/view?usp=drivesdk" target="_blank" rel="noopener">View fellowship certificate <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PROJECTS ============ -->
+    <section class="section section-dark" id="projects">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Projects</p>
+          <h2>Things I've designed and built</h2>
+          <p>Formula Student and composites work, with more projects on the way.</p>
+        </header>
+
+        <div class="carousel reveal" role="region" aria-roledescription="carousel" aria-label="Projects">
+          <div class="cf-side">
+            <div class="cf-stage">
+              <button class="cf-card is-active" type="button">
+                <span class="cf-photos">
+                  <img class="cf-photo is-active" src="assets/images/gallery/fsae-competition.jpg" alt="" style="object-position: 50% 50%" loading="lazy">
+                  <img class="cf-photo" src="assets/images/gallery/fsae-team.jpg" alt="" style="object-position: 50% 40%" loading="lazy">
+                </span>
+                <span class="cf-label"><span class="cf-kicker">Senior Powertrain Engineer</span><span class="cf-title">Team Road-Runner FSAE</span></span>
+              </button>
+              <button class="cf-card" type="button">
+                <span class="cf-photos">
+                  <img class="cf-photo is-active" src="assets/images/gallery/cfrp-results.jpg" alt="" loading="lazy">
+                  <img class="cf-photo" src="assets/images/gallery/cfrp-layup.jpg" alt="" loading="lazy">
+                  <img class="cf-photo" src="assets/images/gallery/cfrp-motor-layout.jpg" alt="" loading="lazy">
+                </span>
+                <span class="cf-label"><span class="cf-kicker">Composite engineer &middot; 2026</span><span class="cf-title">CFRP Rocket Motor Casing</span></span>
+              </button>
+            </div>
+            <div class="cf-controls">
+              <button class="cf-arrow cf-prev" type="button" aria-label="Previous"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              <div class="cf-dots"></div>
+              <button class="cf-arrow cf-next" type="button" aria-label="Next"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </div>
+          <div class="cf-details" aria-live="polite">
+          <article class="cf-detail is-active">
+            <p class="kicker">Formula Student &middot; Senior Powertrain Engineer &middot; 2024 &ndash; 2026</p>
+            <h3>FSAE Powertrain, Accumulator &amp; Seat</h3>
+            <p>Designed drivetrain mounts and accumulator components (Al 6061-T6 container, module holders and HV busbar) in SolidWorks, and checked their stiffness and durability under peak loads and FSAE rules. Selected the final-drive gear ratio through lap-time simulation, and designed and built a GFRP driver seat by vacuum-bagged wet lay-up of chopped-strand mat and epoxy, balancing ergonomics, stiffness, manufacturability and mass within FSAE rules.</p>
+            <ul class="metrics"><li><strong>&minus;30%</strong><span>sprocket weight</span></li><li><strong>3.6 kg</strong><span>GFRP driver seat</span></li></ul>
+            <ul class="chips"><li>SolidWorks</li><li>Structural analysis</li><li>Lap-time simulation</li><li>Composite lay-up</li></ul>
+            <a class="btn btn-dark btn-block" href="https://drive.google.com/file/d/1WA7mQ643cTFZCTlWuuI_itOJOeySN-Lb/view?usp=drivesdk" target="_blank" rel="noopener">View team certificate <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </article>
+          <article class="cf-detail">
+            <p class="kicker">Composite engineer &middot; NIT Rourkela &middot; Jul &ndash; Aug 2026</p>
+            <h3>Solid Rocket Motor Casing</h3>
+            <p>Sized a 300 mm filament-wound CFRP casing to hold 8 MPa operating pressure while staying light, since CFRP is about 5&times; lighter than D6AC steel. Netting analysis set the helical and hoop thicknesses, Classical Laminate Theory checked every ply of the 12-ply [&plusmn;30/90]<sub>2s</sub> layup, and an ANSYS ACP model confirmed the hand calculations.</p>
+            <ul class="metrics"><li><strong>3.0 mm</strong><span>12-ply composite wall</span></li><li><strong>3.64 MPa</strong><span>first-ply failure (matrix cracking)</span></li><li><strong>6%</strong><span>radial growth, ANSYS vs. hand calc</span></li></ul>
+            <ul class="chips"><li>Netting analysis</li><li>Classical Laminate Theory</li><li>ANSYS ACP</li><li>MATLAB</li></ul>
+            
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ RESEARCH ============ -->
+    <section class="section" id="research">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Research</p>
+          <h2>What I'm researching now</h2>
+          <p>Research projects I'm working on right now.</p>
+        </header>
+
+        <div class="carousel reveal" role="region" aria-roledescription="carousel" aria-label="Research">
+          <div class="cf-side">
+            <div class="cf-stage">
+              <button class="cf-card is-active" type="button">
+                <span class="cf-photos">
+                  <img class="cf-photo is-active" src="assets/images/gallery/gfrp-cryogenic.jpg" alt="" style="object-position: 50% 50%" loading="lazy">
+                  <img class="cf-photo" src="assets/images/gallery/gfrp-tensile-test.jpg" alt="" style="object-position: 50% 50%" loading="lazy">
+                  <img class="cf-photo" src="assets/images/gallery/gfrp-flexural-test.jpg" alt="" style="object-position: 50% 50%" loading="lazy">
+                </span>
+                <span class="cf-label"><span class="cf-kicker">Research &middot; ongoing</span><span class="cf-title">GFRP Thermal Shock</span></span>
+              </button>
+              <button class="cf-card" type="button">
+                <span class="cf-photos">
+                  <img class="cf-photo is-active" src="assets/images/gallery/pinn-network.svg" alt="" loading="lazy">
+                </span>
+                <span class="cf-label"><span class="cf-kicker">Research &middot; ongoing</span><span class="cf-title">Inverse PINN for Hydrogels</span></span>
+              </button>
+            </div>
+            <div class="cf-controls">
+              <button class="cf-arrow cf-prev" type="button" aria-label="Previous"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+              <div class="cf-dots"></div>
+              <button class="cf-arrow cf-next" type="button" aria-label="Next"><svg class="icon" aria-hidden="true"><use href="#i-arrow-right"/></svg></button>
+            </div>
+          </div>
+          <div class="cf-details" aria-live="polite">
+          <article class="cf-detail is-active">
+            <p class="kicker">Research &middot; NIT Rourkela &middot; Mar 2026 &ndash; present</p>
+            <h3>Thermo-Mechanical Behaviour of GFRP Laminates</h3>
+            <p>Studying how 12-ply GFRP/epoxy laminates behave after cryogenic (&minus;196&nbsp;&deg;C) and elevated-temperature conditioning over different exposure times, by testing their tensile and flexural response. My ABAQUS model of the tensile coupon predicts the tensile modulus within 1% of the experimental value, and I'm building ANSYS composite models to link stiffness and failure behaviour to the measured properties.</p>
+            <ul class="chips"><li>ABAQUS</li><li>ANSYS</li><li>Composites</li><li>Tensile &amp; flexural testing</li></ul>
+            <p class="ongoing"><span class="dot" aria-hidden="true"></span> Ongoing research project</p>
+          </article>
+          <article class="cf-detail">
+            <p class="kicker">Research &middot; ongoing</p>
+            <h3>Inverse PINN: Crack Length in Hydrogels</h3>
+            <p>Developing an inverse physics-informed neural network (PINN) that predicts the crack length in a hydrogel structure from its measured natural frequencies. The network learns from frequency data while the vibration physics is built into its training, so its predictions respect the physics, not just the data.</p>
+            <ul class="chips"><li>Physics-informed neural networks</li><li>Inverse problems</li><li>Modal analysis</li><li>Hydrogels</li><li>Python</li></ul>
+            <p class="ongoing"><span class="dot" aria-hidden="true"></span> Ongoing research project</p>
+          </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ SKILLS ============ -->
+    <section class="section" id="skills">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Skills</p>
+          <h2>Software I work with</h2>
+          <p>The tools I use across my internships, research and team projects.</p>
+        </header>
+
+        <!-- Logos live in assets/images/logos/. Until a logo file exists, its tile shows the letters in data-mono. -->
+        <ul class="tool-grid">
+          <li class="card tool reveal">
+            <span class="tool-logo" data-mono="SW"><img src="assets/images/logos/solidworks.svg" alt="" class="wordmark"></span>
+            <span class="tool-name">SolidWorks</span>
+            <span class="tool-use">CAD &middot; CSWP certified</span>
+          </li>
+          <li class="card tool reveal">
+            <span class="tool-logo" data-mono="CA"><img src="assets/images/logos/catia.svg" alt="" class="wordmark"></span>
+            <span class="tool-name">CATIA</span>
+            <span class="tool-use">CAD</span>
+          </li>
+          <li class="card tool reveal">
+            <span class="tool-logo" data-mono="Cr"><img src="assets/images/logos/creo.svg" alt="" class="wordmark"></span>
+            <span class="tool-name">Creo</span>
+            <span class="tool-use">Parametric &amp; Simulate</span>
+          </li>
+          <li class="card tool reveal">
+            <span class="tool-logo" data-mono="An"><img src="assets/images/logos/ansys.svg" alt="" class="wordmark"></span>
+            <span class="tool-name">Ansys</span>
+            <span class="tool-use">FEA, Workbench, ACP</span>
+          </li>
+          <li class="card tool reveal">
+            <span class="tool-logo" data-mono="Ab"><img src="assets/images/logos/abaqus.png" alt=""></span>
+            <span class="tool-name">Abaqus</span>
+            <span class="tool-use">FEA &middot; composites</span>
+          </li>
+          <li class="card tool reveal">
+            <span class="tool-logo" data-mono="ML"><img src="assets/images/logos/matlab.png" alt=""></span>
+            <span class="tool-name">MATLAB</span>
+            <span class="tool-use">Modelling &amp; data</span>
+          </li>
+          <li class="card tool reveal">
+            <span class="tool-logo" data-mono="Ex"><img src="assets/images/logos/excel.svg" alt=""></span>
+            <span class="tool-name">Excel</span>
+            <span class="tool-use">Data &amp; calculations</span>
+          </li>
+          <li class="card tool reveal">
+            <span class="tool-logo" data-mono="VS"><img src="assets/images/logos/vscode.svg" alt=""></span>
+            <span class="tool-name">VS Code</span>
+            <span class="tool-use">Python coding</span>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ RESUME ============ -->
+    <section class="section" id="resume">
+      <div class="container">
+        <header class="section-head section-head-center reveal">
+          <p class="eyebrow">At a glance</p>
+          <h2>Resume</h2>
+        </header>
+
+        <div class="resume">
+          <div class="resume-col">
+            <section class="resume-group reveal" aria-labelledby="r-edu">
+              <h3 class="resume-label" id="r-edu">Education</h3>
+              <ol class="resume-list">
+                <li class="resume-item">
+                  <div>
+                    <h4>B.Tech in Mechanical Engineering</h4>
+                    <p class="ri-org">National Institute of Technology, Rourkela</p>
+                    <p class="ri-note">CGPA 9.12</p>
+                  </div>
+                  <span class="ri-date">Aug 2023 &ndash; Present</span>
+                </li>
+                <li class="resume-item">
+                  <div>
+                    <h4>Class XII (CBSE), Science (PCM)</h4>
+                    <p class="ri-org">Jupiter Public School, Bhubaneswar</p>
+                    <p class="ri-note">98%</p>
+                  </div>
+                  <span class="ri-date">2022</span>
+                </li>
+                <li class="resume-item">
+                  <div>
+                    <h4>Class X (CBSE)</h4>
+                    <p class="ri-org">St. Xavier's High School, Baripada</p>
+                    <p class="ri-note">94.6%</p>
+                  </div>
+                  <span class="ri-date">2020</span>
+                </li>
+              </ol>
+            </section>
+
+            <section class="resume-group reveal" aria-labelledby="r-work">
+              <h3 class="resume-label" id="r-work">Work experience</h3>
+              <ol class="resume-list">
+                <li class="resume-item">
+                  <div>
+                    <h4>Design Intern (R&amp;D)</h4>
+                    <p class="ri-org">TVS Motor Company, Hosur, Tamil Nadu</p>
+                    <p class="ri-note">FEA of an EV powertrain gearcase mount failure; a tapered-rib design with 61% lower peak stress; early-stage mount-load models.</p>
+                    <a class="ri-link" href="https://drive.google.com/file/d/19S4fWX4-r5jKqtfaYNmbVo36NkpBLurU/view?usp=drivesdk" target="_blank" rel="noopener">Certificate <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                  </div>
+                  <span class="ri-date">May &ndash; Jul 2026</span>
+                </li>
+                <li class="resume-item">
+                  <div>
+                    <h4>IAS Summer Research Fellow</h4>
+                    <p class="ri-org">Indian Institute of Science (IISc), Bengaluru</p>
+                    <p class="ri-note">Microthruster testing in high vacuum; a modular thruster assembly that cut component replacement time by 75%.</p>
+                    <a class="ri-link" href="https://drive.google.com/file/d/1OfYV0QfSX2Svei1luyRqaD5AEFLZe6mP/view?usp=drivesdk" target="_blank" rel="noopener">Certificate <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                  </div>
+                  <span class="ri-date">May &ndash; Jul 2025</span>
+                </li>
+              </ol>
+            </section>
+          </div>
+
+          <div class="resume-col">
+            <section class="resume-group reveal" aria-labelledby="r-proj">
+              <h3 class="resume-label" id="r-proj">Research &amp; team projects</h3>
+              <ol class="resume-list">
+                <li class="resume-item">
+                  <div>
+                    <h4>Thermo-Mechanical Behaviour of GFRP/Epoxy Laminates</h4>
+                    <p class="ri-org">Research project, NIT Rourkela</p>
+                  </div>
+                  <span class="ri-date">Mar 2026 &ndash; Present</span>
+                </li>
+                <li class="resume-item">
+                  <div>
+                    <h4>Solid Rocket Motor Casing</h4>
+                    <p class="ri-org">Composite engineer, NIT Rourkela</p>
+                  </div>
+                  <span class="ri-date">Jul &ndash; Aug 2026</span>
+                </li>
+                <li class="resume-item">
+                  <div>
+                    <h4>Team Road-Runner, FSAE</h4>
+                    <p class="ri-org">Senior Powertrain Engineer, NIT Rourkela</p>
+                    <a class="ri-link" href="https://drive.google.com/file/d/1WA7mQ643cTFZCTlWuuI_itOJOeySN-Lb/view?usp=drivesdk" target="_blank" rel="noopener">Certificate <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                  </div>
+                  <span class="ri-date">Nov 2024 &ndash; Mar 2026</span>
+                </li>
+              </ol>
+            </section>
+
+            <section class="resume-group reveal" aria-labelledby="r-cert">
+              <h3 class="resume-label" id="r-cert">Certifications</h3>
+              <ol class="resume-list">
+                <li class="resume-item">
+                  <div>
+                    <h4>Mechanics of Fiber Reinforced Polymer Composite Structures</h4>
+                    <p class="ri-org">NPTEL &middot; Classical Lamination Theory, composite failure criteria and hygrothermal behaviour</p>
+                    <a class="ri-link" href="https://nptel.ac.in/noc/E_Certificate/NOC26ME25S116470000404756531" target="_blank" rel="noopener">Certificate <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                  </div>
+                  <span class="ri-date">May 2026</span>
+                </li>
+                <li class="resume-item">
+                  <div>
+                    <h4>Introduction to Programming with MATLAB</h4>
+                    <p class="ri-org">Programming, data analysis and visualisation, applied to lap-time evaluation and ABD-matrix solving</p>
+                    <a class="ri-link" href="https://drive.google.com/file/d/1hRQBauOReQ2e9sUkUkqueeboE_RKCIiE/view?usp=drive_link" target="_blank" rel="noopener">Certificate <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                  </div>
+                  <span class="ri-date">Jun 2025</span>
+                </li>
+                <li class="resume-item">
+                  <div>
+                    <h4>SOLIDWORKS Design Professional (CSWP)</h4>
+                    <p class="ri-org">Parametric part modelling, configurations, design tables and assembly design</p>
+                    <a class="ri-link" href="https://cv.virtualtester.com/qr/?b=SLDWRKS&amp;i=C-ZYVD279MJG" target="_blank" rel="noopener">Verify <svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+                  </div>
+                  <span class="ri-date">Jan 2025</span>
+                </li>
+              </ol>
+            </section>
+
+            <section class="resume-group reveal" aria-labelledby="r-lead">
+              <h3 class="resume-label" id="r-lead">Leadership</h3>
+              <ol class="resume-list">
+                <li class="resume-item">
+                  <div>
+                    <h4>Creative Head, AASRA (The Social Service Club)</h4>
+                    <p class="ri-org">NIT Rourkela</p>
+                  </div>
+                  <span class="ri-date">Apr 2024 &ndash; May 2025</span>
+                </li>
+              </ol>
+            </section>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BEYOND ACADEMICS (drumming) ============ -->
+    <section class="section section-dark" id="beyond">
+      <div class="container">
+        <header class="section-head reveal">
+          <p class="eyebrow">Beyond academics</p>
+          <h2>Behind the drum kit</h2>
+          <p>Away from CAD models and test rigs, I'm a drummer. Playing live keeps me disciplined and in sync with the people around me, and the stage is where I recharge.</p>
+        </header>
+
+        <div class="drum-grid">
+          <figure class="drum-tile drum-a reveal">
+            <img src="assets/images/drums/drums-closeup.jpg" alt="Prabhudutta playing the drums on stage, close-up" width="933" height="1400" loading="lazy">
+          </figure>
+          <figure class="drum-tile drum-b reveal">
+            <img src="assets/images/drums/drums-red-stage.jpg" alt="Prabhudutta on stage behind a drum kit, raising a drumstick against a red light display" width="1050" height="1400" loading="lazy">
+          </figure>
+          <figure class="drum-tile drum-c reveal">
+            <img src="assets/images/drums/drums-spotlight.jpg" alt="Prabhudutta drumming under a spotlight on a dark stage" width="1399" height="1400" loading="lazy">
+          </figure>
+          <figure class="drum-tile drum-d reveal">
+            <img src="assets/images/drums/drums-band.jpg" alt="Group photo with fellow musicians on stage around the drum kit" width="1050" height="1400" loading="lazy">
+          </figure>
+          <figure class="drum-tile drum-e reveal">
+            <img src="assets/images/drums/drums-stage-lights.jpg" alt="Prabhudutta behind the drum kit with arms spread under the stage lights" width="788" height="1400" loading="lazy">
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CONTACT ============ -->
+    <section class="section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <p class="eyebrow">Contact</p>
+          <h2>Let's build something together</h2>
+          <p>
+            Have a role, a research opportunity or a question about my work? Email and LinkedIn are the
+            quickest ways to reach me.
+          </p>
+
+          <div class="contact-cards">
+            <a class="contact-card" data-link="gmail" href="mailto:prabhuduttamangual@gmail.com" target="_blank" rel="noopener">
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></span>
+              <span><strong>Gmail</strong><span class="sub" data-text="email">prabhuduttamangual@gmail.com</span></span>
+              <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+            <a class="contact-card" data-link="linkedin" href="https://www.linkedin.com/in/prabhudutta-mangual-1709a7190/" target="_blank" rel="noopener">
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></span>
+              <span><strong>LinkedIn</strong><span class="sub">Prabhudutta Mangual</span></span>
+              <svg class="icon arrow" aria-hidden="true"><use href="#i-arrow-right"/></svg>
+            </a>
+            <div class="contact-card">
+              <span class="contact-icon"><svg class="icon" aria-hidden="true"><use href="#i-map-pin"/></svg></span>
+              <span><strong>NIT Rourkela, Odisha</strong><span class="sub">India</span></span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <h3>Send me a message</h3>
+          <p class="form-note">It comes straight to my inbox, and I'll reply to the email you give.</p>
+          <label class="field">
+            <span>Your name</span>
+            <input type="text" name="name" autocomplete="name" required>
+          </label>
+          <label class="field">
+            <span>Your email</span>
+            <input type="email" name="email" autocomplete="email" required>
+          </label>
+          <label class="field">
+            <span>Subject <small>(optional)</small></span>
+            <input type="text" name="subject" placeholder="Opportunity at ...">
+          </label>
+          <label class="field">
+            <span>Message</span>
+            <textarea name="message" rows="5" required></textarea>
+          </label>
+          <!-- spam trap: real visitors never see or fill this field -->
+          <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <button class="btn btn-dark btn-block" type="submit">
+            <span class="btn-label">Send message</span> <svg class="icon" aria-hidden="true"><use href="#i-send"/></svg>
+          </button>
+          <p class="form-status" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#home" class="brand">Prabhudutta Mangual</a>
+        <p class="footer-tag">Mechanical Engineering &middot; NIT Rourkela</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer">
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#research">Research</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <ul class="social-row" aria-label="Social links">
+        <li><a class="social-btn" data-link="gmail" href="mailto:prabhuduttamangual@gmail.com" target="_blank" rel="noopener" aria-label="Email me on Gmail"><svg class="icon" aria-hidden="true"><use href="#i-mail"/></svg></a></li>
+        <li><a class="social-btn" data-link="linkedin" href="https://www.linkedin.com/in/prabhudutta-mangual-1709a7190/" target="_blank" rel="noopener" aria-label="LinkedIn profile"><svg class="icon" aria-hidden="true"><use href="#i-linkedin"/></svg></a></li>
+      </ul>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Prabhudutta Mangual. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button class="to-top" type="button" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"/></svg>
+  </button>
+  <div class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
