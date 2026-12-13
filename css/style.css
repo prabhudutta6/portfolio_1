@@ -49,7 +49,9 @@
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 1.5rem;
+  scrollbar-width: none;            /* hide the page scrollbar (Firefox); scrolling still works */
 }
+html::-webkit-scrollbar { display: none; }  /* hide it in Chrome, Edge and Safari */
 
 body {
   margin: 0;
